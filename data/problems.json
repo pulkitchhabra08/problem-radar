@@ -1,5 +1,17 @@
 [
   {
+    "id": "hn_24291880",
+    "title": "Complex and Time-Consuming Video Editing for Beginner Creators",
+    "description": "Beginner YouTubers spend an excessive amount of time editing videos using overly complex tools. The steep learning curve and tedious manual editing tasks drain creators' energy and slow down content production.",
+    "audience": "Beginner YouTubers and Content Creators",
+    "category": "Productivity",
+    "difficulty": "Hard",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=24291880",
+    "upvotes": 15,
+    "comments": 26
+  },
+  {
     "id": "hn_44447389",
     "title": "Data Curation and Cleaning for AI Model Training",
     "description": "Preparing datasets for training or fine-tuning AI models requires excessive manual effort to filter noise, ensure data diversity, and balance volume. Machine learning practitioners struggle with the lack of streamlined, automated tools for high-quality dataset preparation.",
