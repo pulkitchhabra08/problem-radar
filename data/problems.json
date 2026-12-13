@@ -1,5 +1,53 @@
 [
   {
+    "id": "hn_20182333",
+    "title": "Inefficient and Frustrating Remote Employee Onboarding",
+    "description": "Onboarding new team members in a fully remote environment is often time-consuming, disjointed, and frustrating for both managers and new hires. Companies struggle to efficiently get new remote employees setup, trained, and integrated into workflow systems.",
+    "audience": "Remote team leads, HR managers, and founders of remote companies",
+    "category": "Operations",
+    "difficulty": "Medium",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=20182333",
+    "upvotes": 3,
+    "comments": 3
+  },
+  {
+    "id": "hn_46045296",
+    "title": "Slow iteration and build tooling friction in modern C++",
+    "description": "Developers building high-performance C++ applications face severe iteration delays due to complex dependency management, slow clean builds, and ABI mismatches between local environments and CI runners. This causes teams to spend excessive time debugging build errors rather than shipping features.",
+    "audience": "C++ Developers and Infrastructure Engineers",
+    "category": "Developer Tools",
+    "difficulty": "Hard",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=46045296",
+    "upvotes": 4,
+    "comments": 3
+  },
+  {
+    "id": "hn_42827176",
+    "title": "Inconsistent OpenAPI SDK generation and spec drift",
+    "description": "OpenAPI code generation tools often produce buggy or unidiomatic SDKs across different programming languages. Developers face constant challenges keeping generated code, types, and server stubs synchronized with evolving API specifications.",
+    "audience": "API Developers, Software Engineers, Developer Relations",
+    "category": "Developer Tools",
+    "difficulty": "Hard",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=42827176",
+    "upvotes": 1,
+    "comments": 0
+  },
+  {
+    "id": "hn_41487501",
+    "title": "OpenAPI Spec is Too Complex for Code Generation",
+    "description": "Developers struggle using OpenAPI Specification for code generation because it was primarily designed for documentation rather than schema-first development. Achieving end-to-end type safety across HTTP clients and server models remains difficult and frustrating with existing OpenAPI toolchains.",
+    "audience": "Software Engineers, API Developers, and Backend Developers",
+    "category": "Developer Tools",
+    "difficulty": "Hard",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=41487501",
+    "upvotes": 3,
+    "comments": 1
+  },
+  {
     "id": "hn_24291880",
     "title": "Complex and Time-Consuming Video Editing for Beginner Creators",
     "description": "Beginner YouTubers spend an excessive amount of time editing videos using overly complex tools. The steep learning curve and tedious manual editing tasks drain creators' energy and slow down content production.",
